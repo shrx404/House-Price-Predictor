@@ -21,21 +21,21 @@ This project provides a comprehensive end-to-end machine learning pipeline to pr
 
 We observed a right-skewed distribution in housing prices, which led us to apply log transformations in advanced modeling stages to normalize the target variable.
 
-![Price Distribution](price_distribution.png)
+![Price Distribution](charts/price_distribution.png)
 
 ### 2. Feature Correlations
 
 Key drivers for price include **Area**, **Bathrooms**, and **Air Conditioning**. The heatmap below illustrates how different features relate to the final sale price.
 
-![Correlation Heatmap](correlation_heatmap.png)
+![Correlation Heatmap](charts/correlation_heatmap.png)
 
 ### 3. Model Predictions
 
 We compared actual vs. predicted values for our primary models. While Linear Regression provided a strong baseline, ensemble methods were tested to capture non-linear relationships.
 
-|          Linear Regression           |        Random Forest         |
-| :----------------------------------: | :--------------------------: |
-| ![LinReg](actual_vs_pred_linreg.png) | ![RF](actual_vs_pred_rf.png) |
+|              Linear Regression              |            Random Forest            |
+| :-----------------------------------------: | :---------------------------------: |
+| ![LinReg](charts/actual_vs_pred_linreg.png) | ![RF](charts/actual_vs_pred_rf.png) |
 
 ---
 
@@ -43,7 +43,7 @@ We compared actual vs. predicted values for our primary models. While Linear Reg
 
 After testing various configurations, we compared the R2 scores of all models to determine the best fit for this specific dataset:
 
-![Model Comparison](model_comparison.png)
+![Model Comparison](charts/model_comparison.png)
 
 ### Key Findings:
 
